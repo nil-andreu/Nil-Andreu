@@ -1,6 +1,6 @@
 ## Hello World 👋
 
-### I am Nil Andreu, Machine Learning Engineer & student of Data Science & ML in University of Barcelona.
+### I am Nil Andreu, Machine Learning Engineer.
 
 🔭 What I'm currently using in **application development** is **HTML**, **CSS** (Grid, Flexbox, Bootstrap & Sass), **JavaScript** & **TypeScript** (with React, Three & gsap), **SQL**, **Python** (FastAPI, Flask, Django & Django Rest Framework) & **Golang** (Gin).
 
