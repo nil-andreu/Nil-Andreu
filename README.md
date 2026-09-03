@@ -11,8 +11,7 @@
 👨‍💻 My actual **statistics** in GitHub:
 
 <p align="center">
-<img width="50%"  src="https://github-readme-stats.vercel.app/api?username=nil-andreu&count_private=true&show_icons=true&include_all_commits=false&hide_border=true&hide_title=true" />
-<img width="44%"  src="https://github-readme-streak-stats.herokuapp.com/?user=nil-andreu&hide_border=true" />
+<img width="70%"  src="https://github-readme-streak-stats.herokuapp.com/?user=nil-andreu&hide_border=true" />
 </p>
 
 
@@ -20,7 +19,4 @@
 
 - [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (33k Stars): worked in **NLP** for the **messages classification** regarding its toxicity & creation of embeddings message for **clustering**/**similarity**. Done with **FastAPI**, **alembic**, **asyncio** & **HuggingFace**.
 
-
-
-📫 How to reach me: nilandreug@gmail.com
-
+📫 How to reach me: [Nil Andreu](https://es.linkedin.com/in/nil-andreu-gordillo)
