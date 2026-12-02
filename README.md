@@ -1,22 +1,30 @@
-## Hello World 👋
-
-### I am Nil Andreu, Machine Learning Engineer.
-
-🔭 What I'm currently using in **application development** is **HTML**, **CSS** (Grid, Flexbox, Bootstrap & Sass), **JavaScript** & **TypeScript** (with React, Three & gsap), **SQL**, **Python** (FastAPI, Flask, Django & Django Rest Framework) & **Golang** (Gin).
-
-👯 For **data science** I have experience working with **statsmodels**, **Pandas**, **scikit-learn**, **PyTorch** (including PyTorch Lightning), **Tensorflow** & **Keras**.
-
-🌱 In **insfrastructure**, have used **Docker**, **Kubernetes**, **Terraform** in Google Cloud & AWS.
-
-👨‍💻 My actual **statistics** in GitHub:
-
 <p align="center">
-<img width="70%"  src="https://github-readme-streak-stats.herokuapp.com/?user=nil-andreu&hide_border=true" />
+  <img src="assets/header.svg" alt="Nil Andreu, Senior Machine Learning Engineer. I build the models that decide what you see next." width="100%">
 </p>
 
+I'm a Senior Machine Learning Engineer at **Lingokids**, in Barcelona. I build recommendation systems and the infrastructure that runs them in production. Outside work, I build products with AI agents.
 
-⚡ Some of my relevant contributions to Open Source:
+- **Recommendations at scale.** Learning-to-rank models that serve around 1 million children a day at Lingokids. Before that, recommendations and personalization at Veepee.
+- **Model serving.** I led a gRPC serving layer in Scala for 30+ models at Veepee, moving from TFServing to ONNX.
+- **Backend for money.** Seller payouts and financial reconciliation at Back Market.
 
-- [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (33k Stars): worked in **NLP** for the **messages classification** regarding its toxicity & creation of embeddings message for **clustering**/**similarity**. Done with **FastAPI**, **alembic**, **asyncio** & **HuggingFace**.
+### Things I've built
 
-📫 How to reach me: [Nil Andreu](https://es.linkedin.com/in/nil-andreu-gordillo)
+<p align="center">
+  <a href="https://duckstreak.com"><img src="assets/card-duckstreak.svg" alt="DuckStreak: backend engineering in short videos, made with a pipeline of AI agents. 6 million views in one month and 20,000 followers" width="49%"></a>
+  <a href="https://github.com/nil-andreu/agent-handbrake"><img src="assets/card-agent-handbrake.svg" alt="agent-handbrake: stops AI coding agents from running commands you can't take back" width="49%"></a>
+</p>
+
+The code from the DuckStreak videos is open: [code-loops](https://github.com/duckstreakapp/code-loops) and [leetcode](https://github.com/duckstreakapp/leetcode).
+
+I also built **Fitable** (private) alone: an AI content studio for fashion brands, from the data model to billing, infrastructure and video rendering.
+
+### Tools I use
+
+<p align="center">
+  <img src="assets/tools.svg" alt="Venn diagram of my tools. ML: LightGBM, TensorFlow, PyTorch. Data: Databricks, BigQuery, dbt. Backend: Scala, Java, TypeScript, FastAPI, Django, PostgreSQL. ML and data: MLflow, Spark. ML and backend: ONNX, gRPC. Data and backend: SQL, Airflow. In all three: Python. It all runs on Docker, Kubernetes, Terraform, Google Cloud and AWS." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nil-andreu-gordillo/"><b>Let's talk on LinkedIn</b></a>
+</p>
